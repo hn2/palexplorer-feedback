@@ -24,7 +24,7 @@ differ.
 for streams.
 
 **Mobile (Android)** browses and streams from your own computers and from pals.
-Early build, shared on request in Discord. iOS is not available yet.
+Early preview build, shared on request in Discord. It will not update to the later tester build: uninstall it first when that build arrives. iOS is not available yet.
 
 ## Core ideas
 

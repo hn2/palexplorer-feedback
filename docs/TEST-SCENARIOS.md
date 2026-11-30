@@ -116,6 +116,8 @@ on different networks for scenarios L and M.
 
 **Goal:** the phone reaches your computers and streams.
 
+The Android build is an early preview. It will not update to the later tester build: uninstall it first when that build arrives.
+
 1. Ask for the build in Discord `#general` and install it.
 2. Sign in with the identity from your computer.
 3. Browse a computer's share; play a song and a video.
