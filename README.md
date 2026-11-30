@@ -27,7 +27,7 @@ Product site: https://palexplorer.com
 | Command-line tool (`pal`) | Included with the desktop app (Help → Command Line); the npm package can lag behind, so prefer the desktop install | See [docs/KNOWLEDGE-BASE.md](docs/KNOWLEDGE-BASE.md) |
 | PAL/3 protocol (device-to-device transport) | Used by the desktop app, the command-line tool and mobile | Test it through those, see scenarios L and M |
 | Web | Account area and the in-browser player on palexplorer.com | https://palexplorer.com |
-| Mobile (Android) | Early build, shared on request in Discord | Ask in `#general` |
+| Mobile (Android) | Early preview build (preview, outside the main beta), shared on request in Discord. It will not update to the later tester build: uninstall it first when that build arrives. | Ask in `#general` |
 | macOS, Linux, headless servers, iOS | Coming; not testable yet | — |
 
 ## Before you start
